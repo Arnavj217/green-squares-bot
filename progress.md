@@ -910,3 +910,4 @@
 [2026-12-16 07:08:45 AM] Don’t break the streak — commit today!
 [2026-12-16 07:08:45 AM] Progress, not perfection.
 [2026-12-16 07:08:45 AM] It’s not about perfection. It’s about progress.
+[2026-12-16 07:08:45 AM] Push yourself, because no one else is going to do it for you.
